@@ -1,11 +1,6 @@
- <h1 align="center">CARLOS ARTEAGA RODULFO</h1>
-
-<h3 align="center">ANALISTA DE DATOS | BUSINESS INTELLIGENCE | ANÁLISIS ESTADÍSTICO</h3>
-
 <p align="center">
-Transformo datos en soluciones empresariales y oportunidades de mejora.
-</p>
-
+  <img src="Imagenes/Portada_Profesional.png" alt="Portada profesional" width="100%">
+ 
 <p align="center">
 <a href="https://www.linkedin.com/in/carlos-alfredo-arteaga-rodulfo-7210783a7">LinkedIn</a> ·
 <a href="https://github.com/carlosarteagarodulfo">GitHub</a>
