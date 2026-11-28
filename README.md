@@ -41,17 +41,6 @@ Mi enfoque no se limita a elaborar gráficos o informes. Busco comprender las ne
 ![Banner AdventureWorks](./Imagenes/Banner_AdventureWorks.png)
 **Objetivo:** analizar la información comercial de la empresa para identificar problemas, descubrir oportunidades y proponer soluciones que contribuyan a mejorar sus resultados.
 
-### Alcance del análisis
-
-| Indicador | Resultado |
-|---|---:|
-| Registros de ventas | 60.398 |
-| Pedidos | 27.659 |
-| Clientes | 18.484 |
-| Productos vendidos | 158 |
-| Países | 6 |
-| Territorios comerciales | 10 |
-
 ### Principales hallazgos
 
 - **Rentabilidad:** el canal de ventas online obtuvo un margen de utilidad bruta del 41,15 %.
