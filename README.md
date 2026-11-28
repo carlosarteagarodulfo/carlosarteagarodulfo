@@ -43,7 +43,9 @@ Mi enfoque no se limita a elaborar gráficos o informes. Busco comprender las ne
 # PORTAFOLIO DE PROYECTOS
 
 ## 01. AdventureWorks – Análisis Comercial y Business Intelligence
-
+<p align="center">
+  <img src="Imagenes/Banner_AdventureWorks.png" alt="AdventureWorks" width="100%">
+</p>
 **Objetivo:** analizar la información comercial de la empresa para identificar problemas, descubrir oportunidades y proponer soluciones que contribuyan a mejorar sus resultados.
 
 ### Principales hallazgos
