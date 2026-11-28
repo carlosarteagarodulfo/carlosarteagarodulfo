@@ -1,15 +1,15 @@
- 
-<div align="center">
+ <h1 align="center">CARLOS ARTEAGA RODULFO</h1>
 
-# CARLOS ARTEAGA RODULFO
+<h3 align="center">ANALISTA DE DATOS | BUSINESS INTELLIGENCE | ANÁLISIS ESTADÍSTICO</h3>
 
-### ANALISTA DE DATOS | BUSINESS INTELLIGENCE | ANÁLISIS ESTADÍSTICO
+<p align="center">
+Transformo datos en soluciones empresariales y oportunidades de mejora.
+</p>
 
-**Transformo datos en soluciones empresariales y oportunidades de mejora.**
-
-[LinkedIn](https://www.linkedin.com/in/carlos-alfredo-arteaga-rodulfo-7210783a7) · [GitHub](https://github.com/carlosarteagarodulfo)
-
-</div>
+<p align="center">
+<a href="https://www.linkedin.com/in/carlos-alfredo-arteaga-rodulfo-7210783a7">LinkedIn</a> ·
+<a href="https://github.com/carlosarteagarodulfo">GitHub</a>
+</p>
 
 ---
 
@@ -21,6 +21,8 @@ Mi trabajo se orienta a identificar oportunidades de mejora, detectar ineficienc
 
 Mi enfoque no se limita a elaborar gráficos o informes. Busco comprender las necesidades de cada negocio y utilizar los datos para encontrar soluciones prácticas que contribuyan a mejorar sus resultados.
 
+---
+
 ## Áreas de especialización
 
 - **Análisis comercial:** evaluación de ventas, productos, clientes y mercados.
@@ -28,6 +30,8 @@ Mi enfoque no se limita a elaborar gráficos o informes. Busco comprender las ne
 - **Business Intelligence:** desarrollo de indicadores y dashboards para apoyar decisiones empresariales.
 - **Análisis estadístico:** aplicación de métodos estadísticos para identificar relaciones y patrones.
 - **Optimización empresarial:** identificación de ineficiencias y oportunidades de mejora.
+
+---
 
 ## Herramientas y conocimientos técnicos
 
@@ -49,11 +53,11 @@ Mi enfoque no se limita a elaborar gráficos o informes. Busco comprender las ne
 
 ### Principales hallazgos
 
-- **Rentabilidad:** la empresa obtuvo un margen de utilidad bruta del 41,15 %.
-- **Productos:** las bicicletas concentran el 96,46 % de los ingresos, mientras que los accesorios presentan un margen superior del 62,60 %.
-- **Clientes:** el 62,86 % realizó una sola compra, evidenciando una oportunidad de mejorar la fidelización.
-- **Mercados:** Estados Unidos y Australia concentran aproximadamente el 63 % de los ingresos.
-- **Crecimiento:** en 2013 las ventas aumentaron un 179,87 % respecto al año anterior.
+- **Rentabilidad:** la empresa obtuvo un margen de utilidad bruta del **41,15 %**.
+- **Productos:** las bicicletas concentran el **96,46 % de los ingresos**, mientras que los accesorios presentan un margen superior del **62,60 %**.
+- **Clientes:** el **62,86 %** realizó una sola compra, evidenciando una oportunidad de mejorar la fidelización.
+- **Mercados:** Estados Unidos y Australia concentran aproximadamente el **63 % de los ingresos**.
+- **Crecimiento:** en 2013 las ventas aumentaron un **179,87 %** respecto al año anterior.
 
 ### Soluciones y recomendaciones empresariales
 
@@ -70,20 +74,20 @@ Mi enfoque no se limita a elaborar gráficos o informes. Busco comprender las ne
 
 ### Componentes del proyecto
 
-- Exploración y análisis de datos mediante SQL.
-- Desarrollo y auditoría de consultas SQL.
-- Modelo de datos dimensional.
-- Desarrollo de indicadores y medidas DAX.
-- Construcción de dashboards interactivos.
-- Validación de resultados entre SQL Server y Power BI.
-- Documentación técnica y empresarial.
-- Informe de hallazgos y recomendaciones.
+- [Consultas SQL](./SQL)
+- [Dashboard Power BI](./POWER_BI)
+- [Imágenes de dashboards](./Imagenes)
+- [Documentación empresarial y técnica](./Documentacion)
+### Vista del dashboard ejecutivo
 
+![Dashboard AdventureWorks](Imagenes/01_Resumen_Ejecutivo.png)
+
+[Ver todos los dashboards del proyecto](./Imagenes)
 ### Resultado del análisis
 
 Se construyó una solución de análisis empresarial que integra consultas SQL, indicadores, validaciones y dashboards interactivos. El estudio permitió identificar oportunidades comerciales y formular recomendaciones fundamentadas en los datos para apoyar la toma de decisiones.
 
-**Nota:** AdventureWorks es una empresa ficticia utilizada con fines de análisis y aprendizaje. El estudio se centra exclusivamente en su canal de ventas online.
+> **Nota:** AdventureWorks es una empresa ficticia utilizada con fines de análisis y aprendizaje. El estudio se centra exclusivamente en su canal de ventas online.
 
 ---
 
@@ -93,6 +97,8 @@ Se construyó una solución de análisis empresarial que integra consultas SQL, 
 - Experiencia en consultoría y análisis estadístico.
 - Experiencia en análisis de costos, indicadores y rendimiento operativo.
 - Experiencia en docencia universitaria.
+
+---
 
 ## Intereses profesionales
 
@@ -115,10 +121,5 @@ Se construyó una solución de análisis empresarial que integra consultas SQL, 
 
 ---
 
-<div align="center">
-
-**DATOS → ANÁLISIS → SOLUCIONES → DECISIONES**
-
-*Transformando información en conocimiento y conocimiento en soluciones empresariales.*
-
-</div>
+<p align="center"><strong>DATOS → ANÁLISIS → SOLUCIONES → DECISIONES</strong></p>
+<p align="center"><em>Transformando información en conocimiento y conocimiento en soluciones empresariales.</em></p>
